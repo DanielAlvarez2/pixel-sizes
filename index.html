@@ -4,8 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .box{
+            border:1px solid black;
+            margin:5px;
+            display: grid;
+            place-content: center;
+        }
+    </style>
 </head>
 <body>
-    
+    <div style="width:8.5in;height:14in;border: 1px solid red;">
+        <div class="box" style="width:100px;height:100px;">100px</div>
+        <div class="box" style="width:200px;height:200px;">200px</div>
+        <div class="box" style="width:300px;height:300px;">300px</div>
+        <div class="box" style="width:400px;height:400px;">400px</div>
+    </div>
 </body>
 </html>
